@@ -1,0 +1,122 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'poppins', sans-serif';
+
+}
+
+html {
+    /* background-color: #1a182b72; */
+    background-image: url('./images/bg1.jpg');
+    /* background-image: url('./images/bg2.jpg'); */
+    background-size: cover;
+    background-position: center center;
+    /* background-attachment: fixed; */
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+
+.container {
+    box-shadow: 0px 2px 11px black;
+   /* box-shadow:  0px 2px 11px #ffdede; */
+    width: 90%;
+    max-width: 470px;
+    background: linear-gradient(135deg, #00feed5c, #548a6c91);
+    /* background: linear-gradient(135deg, #fea50034, #5a548a66); */
+    /* background: linear-gradient(135deg, #fea5001c, #5a548a27); */
+    color: white;
+    margin: 5% auto;
+    text-align: center;
+    padding: 35px 30px;
+    border-radius: 20px;
+}
+
+.search {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0.7;
+}
+
+.search input {
+    padding: 1% 10%;
+    height: 6vh;
+    border-radius: 2%;
+    text-align: center;
+    border: 1px solid black;
+    font-size: 1em;
+}
+
+.search button {
+    border: none;
+    width: 3.5vw;
+    height: 6vh;
+    cursor: pointer;
+    border: 1px solid black;
+    border-radius: 8%;
+}
+
+.search button img {
+    width: 3vw;
+    height: 5.3vh;
+    cursor: pointer;
+}
+
+.weather-icon {
+    width: 170px;
+    /* width: 10vw; */
+    margin-top: 30px;
+    border-radius: 8%;
+    opacity: 0.9;
+}
+
+.weather h1 {
+    font-size: 75px;
+    font-weight: bolder;
+}
+
+.weather h2 {
+    font-size: 35px;
+    font-weight: bold;
+    margin-top: -5px;
+}
+
+.details {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10%;
+    margin-top: 30px;
+}
+
+.d-1 {
+    display: flex;
+    align-items: center;
+    text-align: left;
+}
+
+.d-1 img {
+    width: 65px;
+    height: 60px;
+    border-radius: 6%;
+    opacity: 0.9;
+    margin-right: 10px;
+}
+
+.humidity,
+.wind {
+    font-size: 14px;
+}
+
+.weather {
+    display: none;
+}
+
+.error {
+    margin-top: 10px;
+    text-align: left;
+    color: red;
+    display: none;
+}
